@@ -1,0 +1,25 @@
+
+# API keys and environment variables
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local data and vector database
+data/
+vectorstore/
+chroma_db/
+
+# Model cache
+models/
+.cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
